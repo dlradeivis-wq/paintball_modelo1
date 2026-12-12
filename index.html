@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arena Tática Airsoft</title>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Fonte do vídeo (oculta). O que aparece é o canvas -->
+  <video id="video" muted playsinline preload="auto"></video>
+  <canvas id="soldado" width="720" height="1280" aria-label="Soldado que mira na direção do cursor"></canvas>
+
+  <button id="toggle" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+    <span></span><span></span><span></span>
+  </button>
+
+  <nav id="menu" inert>
+<svg viewBox="238 223 800 2130" xmlns="http://www.w3.org/2000/svg">
+<defs><pattern id="fibra" width="14" height="14" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><rect width="7" height="14" fill="#fff" opacity=".045"/></pattern></defs>
+<path class="casco" d="M270 225H470l35 30h268l33-30h200q30 0 30 30V1070l-30 32v374l30 32v815q0 30-30 30H806l-33-30H505l-35 30H270q-30 0-30-30V1508l30-32V1102l-30-32V255q0-30 30-30z"/>
+<path fill="url(#fibra)" d="M242 495h794v575l-30 32v374l30 32v615H242v-615l30-32v-374l-30-32z"/>
+<path class="fino" d="M240 495H470l30 0M776 495h260M240 2124h796"/>
+<path class="fino" opacity=".35" d="M355 1760V2000M437 1760V2000M519 1760V2000M601 1760V2000M683 1760V2000M765 1760V2000M847 1760V2000M929 1760V2000M242 1826H1034M242 1903H1034M242 1980H1034"/>
+<path class="miolo" d="M285 530h180l33-35h282l32 35h180v1200q0 30-30 30H315q-30 0-30-30z"/>
+<path stroke="#66733d" stroke-width="5" fill="none" d="M302 528h164M810 528h164"/>
+<path class="olivaf" d="M242 962l43 45v48l-43-38z"/><path class="olivaf" d="M1034 962l-43 45v48l43-38z"/><path class="olivaf" d="M242 1618l43-43v-42l-43 37z"/><path class="olivaf" d="M1034 1618l-43-43v-42l43 37z"/><path class="olivaf" d="M502 232h26l8 12h-28zM746 232h28l-8 12h-26z"/><path class="neon" d="M550 238H728"/><path class="olivaf" d="M502 2343h26l8 -12h-28zM746 2343h28l-8 -12h-26z"/><path class="neon" d="M550 2337H728"/>
+<path class="neon" d="M254 1188v205M1022 1188v205M258 1000l16 17M1018 1000l-16 17M256 1580l16-15M1020 1580l-16-15"/>
+<path class="fino" d="M272 292V258h34M970 258h34v34M272 2284v34h34M970 2318h34v-34"/><path class="fino" d="M285 1870V1836h34M958 1836h34v34M285 1946v34h34M958 1980h34v-34"/>
+<path fill="#d9dcc4" d="M311 320l40 22v45l20 12v-55l-37-20h72l-37 20v55l20-12v-45l40-22-9 67-51 41-49-41zM331 355l18 13v12l-10-6v25l-8-6zm79 0l-18 13v12l10-6v25l8-6z"/>
+<text class="marca" x="452" y="374" textLength="385" lengthAdjust="spacingAndGlyphs">STRIKE FORCE</text><text class="sub" x="452" y="416" textLength="184">AIRSOFT</text>
+<path class="traco recolher" d="M930 366l16-16 16 16M930 380l16 16 16-16"/>
+<g id="links">
+<a href="#home" class="item ativo" aria-label="HOME">
+ <rect class="fundo" x="286" y="606" width="700" height="138"/><rect class="barra" x="284" y="606" width="11" height="138"/>
+ <g class="icone" transform="translate(336 635)"><path d="M0 40L40 3l40 37-6 6L40 15 6 46zM12 46L40 21l28 25v30H50V54H30v22H12z"/></g><text x="453" y="692">HOME</text></a>
+<a href="#quem-somos" class="item " aria-label="QUEM SOMOS">
+ <rect class="fundo" x="286" y="914" width="700" height="138"/><rect class="barra" x="284" y="914" width="11" height="138"/>
+ <g class="icone" transform="translate(336 943)"><path d="M16 34C14-8 66-8 64 34H55C60 64 20 64 25 34zM28 36h24v7H28zM0 80c3-22 16-20 24-20l16 9 16-9c8 0 21-2 24 20z"/></g><text x="453" y="1000">QUEM SOMOS</text></a>
+<a href="#galeria" class="item " aria-label="GALERIA">
+ <rect class="fundo" x="286" y="1223" width="700" height="138"/><rect class="barra" x="284" y="1223" width="11" height="138"/>
+ <g class="icone" transform="translate(336 1252)"><path class="traco" d="M2 20V2h18M60 2h18v18M78 60v18H60M20 78H2V60"/><circle cx="40" cy="40" r="28"/><path stroke="#22231f" stroke-width="4" d="M40 12l13 29M64 27L45 52M64 54H33M40 68L27 39M16 53l19-25M16 26h31"/></g><text x="453" y="1309">GALERIA</text></a>
+<a href="#contato" class="item " aria-label="CONTATO">
+ <rect class="fundo" x="286" y="1532" width="700" height="138"/><rect class="barra" x="284" y="1532" width="11" height="138"/>
+ <g class="icone" transform="translate(336 1561)"><path d="M8 2h6v22h30v56H8zM15 32v14h22V32zM16 54h5v5h-5zm9 0h5v5h-5zm9 0h5v5h-5zM16 65h5v5h-5zm9 0h5v5h-5zm9 0h5v5h-5z" fill-rule="evenodd"/><path class="traco" d="M50 20q10 10 0 22M60 12q18 19 0 38"/></g><text x="453" y="1618">CONTATO</text></a>
+</g>
+<g id="recolher" class="recolher" role="button" tabindex="0" aria-label="Recolher ou mostrar os links">
+<path class="pilula" d="M530 1760l33-31h152l32 31-32 31H563z"/>
+<rect class="fino" x="570" y="1743" width="73" height="34" rx="17"/><circle fill="#c9cabf" cx="625" cy="1760" r="13"/><path class="traco" d="M670 1768l16-16 16 16"/></g>
+<g class="info"><text x="283" y="2056">OP. AREA //</text><text x="283" y="2093" xml:space="preserve">22°46'40"S  43°22'31"W</text></g>
+<g class="traco"><path d="M887 2068h46v24h-46zM936 2075v10M959 2092v-9M970 2092v-15M981 2092v-21M990 2092v-27"/><path stroke-width="16" d="M893 2080h24"/>
+<circle cx="360" cy="2222" r="48"/><circle cx="831" cy="2222" r="11"/><path d="M822 2196h18l3 10 10-3 9 16-8 7 8 8-9 15-10-3-3 11h-18l-3-11-10 3-9-15 8-8-8-7 9-16 10 3zM933 2205v-6h-25v46h25v-7M925 2222h30M943 2209l13 13-13 13"/></g>
+<circle fill="#a9ab9e" cx="360" cy="2208" r="17"/><path fill="#a9ab9e" d="M329 2256q4-27 31-27t31 27q-31 18-62 0z"/><circle fill="#4ade62" cx="394" cy="2257" r="12"/>
+<g class="info"><text x="438" y="2204">OPERADOR:</text></g><text class="nome" x="438" y="2255">BRAVO-01</text>
+</svg>
+</nav>
+
+  <canvas id="ceu"></canvas>
+  <div id="tinta"></div>
+  <button id="som" aria-pressed="true">Som ON</button>
+  <aside id="painel" inert><button id="fechar" aria-label="Fechar painel">×</button><h2></h2><p></p></aside>
+  <p id="aviso" role="status">Carregando o operador…</p>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="script.js"></script>
+  <script src="efeitos.js"></script>
+</body>
+</html>
